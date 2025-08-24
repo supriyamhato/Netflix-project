@@ -1,0 +1,91 @@
+
+
+ :root{
+      --bg:#000;
+      --card:#111;
+      --muted:#b3b3b3;
+      --text:#fff;
+      --accent:#e50914;
+      --accent-2:#b20710;
+      --ring: rgba(229,9,20,.4);
+      --radius: 1.25rem;
+      --maxw: 1200px;
+    }
+    /* CSS Reset (trimmed) */
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    button,select,input{font:inherit}
+
+    /* Utility */
+    .container{max-width:var(--maxw);margin-inline:auto;padding-inline:1rem}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1rem;border-radius:.5rem;border:0;background:var(--accent);color:#fff;font-weight:600;cursor:pointer}
+    .btn:hover{background:var(--accent-2)}
+    .pill{padding:.4rem .7rem;border:1px solid #333;border-radius:999px;color:#ddd;background:#00000080}
+    .muted{color:var(--muted)}
+    .grid{display:grid;gap:2rem}
+
+    /* Header */
+    header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg,rgba(0,0,0,.65),rgba(0,0,0,.2),rgba(0,0,0,0));}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
+    .brand{display:flex;align-items:center;gap:.5rem}
+    .logo{width:28px;height:28px;background:var(--accent);clip-path:polygon(35% 0,55% 0,55% 100%,35% 100%);border-radius:2px;box-shadow:0 0 0 6px inset #000}
+    .brand span{font-size:1.4rem;font-weight:800;letter-spacing:.5px}
+    .nav-actions{display:flex;align-items:center;gap:.75rem}
+    .lang{padding:.5rem .7rem;border-radius:.5rem;border:1px solid #333;background:#111;color:#fff}
+
+    /* Hero */
+    .hero{position:relative;isolation:isolate}
+    .hero::before{content:"";position:absolute;inset:0;background:
+      radial-gradient(1200px 400px at 50% -10%,rgba(229,9,20,.35),transparent 60%),
+      linear-gradient(180deg,rgba(0,0,0,.8),rgba(0,0,0,.2) 30%,rgba(0,0,0,.8));
+      z-index:-1}
+    .hero::after{content:"";position:absolute;inset:0;z-index:-2; background:
+      url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?q=80&w=1920&auto=format&fit=crop') center/cover no-repeat;
+      filter:grayscale(20%) saturate(120%) brightness(80%)}
+    .hero-inner{padding:5rem 0 4rem; text-align:center}
+    .hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1;margin:0 0 1rem}
+    .hero p.lead{font-size:clamp(1rem,2.2vw,1.3rem);margin:.25rem 0}
+
+    /* Email form */
+    .cta{margin-top:1.5rem;display:flex;justify-content:center;gap:.5rem;flex-wrap:wrap}
+    .cta input[type=email]{min-width:300px;max-width:480px;width:60vw;padding:1rem;border-radius:.5rem;border:1px solid #333;background:#0b0b0b;color:#fff}
+    .cta .btn{padding:1rem 1.25rem}
+
+    /* Feature rows */
+    section.features{background:linear-gradient(180deg,#000,#050505)}
+    .feature{align-items:center}
+    .feature .copy h2{font-size:clamp(1.5rem,3.2vw,2.5rem);margin:.25rem 0}
+    .feature .copy p{color:#d6d6d6}
+    .feature .art{position:relative}
+    .cardish{background:var(--card);border:1px solid #222;border-radius:var(--radius);padding:1.25rem}
+
+    /* Plans */
+    .plans{padding:3rem 0}
+    .plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+    .plan{position:relative;overflow:hidden}
+    .plan .badge{position:absolute;top:1rem;left:1rem}
+    .price{font-size:2rem;font-weight:800;margin:.25rem 0}
+
+    /* FAQ (details/summary = no JS) */
+    .faq{padding:3rem 0}
+    details.faq-item{background:#111;border:1px solid #222;border-radius:.75rem;padding:1rem}
+    details + details{margin-top:.75rem}
+    details summary{cursor:pointer;list-style:none}
+    details summary::-webkit-details-marker{display:none}
+    details[open]{outline:2px solid var(--ring)}
+
+    /* Footer */
+    footer{border-top:1px solid #222;background:#030303;padding:2rem 0;color:#b3b3b3}
+    .foot-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+    .foot-grid a{display:block;padding:.35rem 0;color:#b3b3b3}
+    .copyr{margin-top:1.5rem;font-size:.9rem}
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .grid.cols-2{grid-template-columns:1fr}
+      .plan-grid{grid-template-columns:1fr}
+      .foot-grid{grid-template-columns:repeat(2,1fr)}
+    }

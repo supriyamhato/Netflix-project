@@ -1,0 +1,184 @@
+
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Netflix Style – HTML & CSS Only</title>
+   <link rel="stylesheet" href="Netflix.css">
+</head>
+<body>
+  
+  <header>
+    <div class="container nav">
+      <div class="brand" aria-label="Brand">
+        <div class="logo" aria-hidden="true"></div>
+        <span>NETFLIX</span>
+      </div>
+      <div class="nav-actions">
+        <select class="lang" aria-label="Choose language">
+          <option>English</option>
+          <option>हिन्दी</option>
+        </select>
+        <a class="btn" href="#">Sign In</a>
+      </div>
+    </div>
+  </header>
+
+  
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="pill">Unlimited films, TV and more</p>
+      <h1>Unlimited movies, TV shows and more.</h1>
+      <p class="lead">Watch anywhere. Cancel anytime.</p>
+      <p class="lead">Ready to watch? Enter your email to create or restart your membership.</p>
+      <form class="cta" action="#" method="get" onsubmit="return false" aria-label="Get started form">
+        <label class="sr-only" for="email">Email address</label>
+        <input id="email" type="email" placeholder="Email address" required />
+        <button class="btn" type="submit">Get Started ›</button>
+      </form>
+    </div>
+  </section>
+
+  
+  <section class="features">
+    <div class="container grid cols-2 feature" style="grid-template-columns: 1.2fr .8fr; padding:3rem 0;">
+      <div class="copy">
+        <h2>Enjoy on your TV</h2>
+        <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+      </div>
+      <div class="art">
+        <div class="cardish">
+          <img alt="TV mock" src="https://images.unsplash.com/photo-1593359677879-4319b3878b38?q=80&w=1200&auto=format&fit=crop" />
+        </div>
+      </div>
+    </div>
+
+    <div class="container grid cols-2 feature" style="grid-template-columns: .8fr 1.2fr; padding:3rem 0;">
+      <div class="art">
+        <div class="cardish">
+          <img alt="Mobile mock" src="https://images.unsplash.com/photo-1557180295-76eee20ae8aa?q=80&w=1200&auto=format&fit=crop" />
+        </div>
+      </div>
+      <div class="copy">
+        <h2>Download your shows to watch offline</h2>
+        <p>Save your favourites easily and always have something to watch.</p>
+      </div>
+    </div>
+
+    <div class="container grid cols-2 feature" style="grid-template-columns: 1.2fr .8fr; padding:3rem 0;">
+      <div class="copy">
+        <h2>Watch everywhere</h2>
+        <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.
+        </p>
+      </div>
+      <div class="art">
+        <div class="cardish">
+          <img alt="Device collage" src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="plans container">
+    <h2 style="text-align:center;margin:0 0 1rem">Choose your plan</h2>
+    <p class="muted" style="text-align:center;margin:0 0 2rem">No extra fees, no contracts. Change or cancel anytime.</p>
+    <div class="plan-grid">
+      <article class="plan cardish">
+        <span class="badge pill">Mobile</span>
+        <h3>Good for 1 device</h3>
+        <p class="price">₹149<span class="muted" style="font-size:1rem">/mo</span></p>
+        <ul class="muted">
+          <li>480p</li>
+          <li>Phone & tablet</li>
+          <li>Ad‑free</li>
+        </ul>
+        <button class="btn" style="margin-top:1rem;width:100%">Choose Mobile</button>
+      </article>
+      <article class="plan cardish">
+        <span class="badge pill">Standard</span>
+        <h3>Full HD on 2 devices</h3>
+        <p class="price">₹499<span class="muted" style="font-size:1rem">/mo</span></p>
+        <ul class="muted">
+          <li>1080p</li>
+          <li>2 simultaneous screens</li>
+          <li>Download on 2 devices</li>
+        </ul>
+        <button class="btn" style="margin-top:1rem;width:100%">Choose Standard</button>
+      </article>
+      <article class="plan cardish" style="outline:2px solid var(--ring)">
+        <span class="badge pill">Premium</span>
+        <h3>Best for families</h3>
+        <p class="price">₹649<span class="muted" style="font-size:1rem">/mo</span></p>
+        <ul class="muted">
+          <li>4K + HDR</li>
+          <li>4 simultaneous screens</li>
+          <li>Download on 6 devices</li>
+        </ul>
+        <button class="btn" style="margin-top:1rem;width:100%">Choose Premium</button>
+      </article>
+    </div>
+  </section>
+
+  
+  <section class="faq container">
+    <h2 style="text-align:center;margin:0 0 1rem">Frequently Asked Questions</h2>
+    <details class="faq-item">
+      <summary><strong>What is Netflix?</strong></summary>
+      <p class="muted">Netflix is a streaming service that offers a wide variety of award‑winning TV shows, movies, anime, documentaries and more.</p>
+    </details>
+    <details class="faq-item">
+      <summary><strong>How much does Netflix cost?</strong></summary>
+      <p class="muted">Plans range depending on resolution and number of screens. Choose the plan that works for you above.</p>
+    </details>
+    <details class="faq-item">
+      <summary><strong>Where can I watch?</strong></summary>
+      <p class="muted">Watch anywhere, anytime. Sign in with your account to watch on the web at netflix.com from your personal computer or on any internet‑connected device that offers the Netflix app.</p>
+    </details>
+    <details class="faq-item">
+      <summary><strong>How do I cancel?</strong></summary>
+      <p class="muted">Cancel online in two clicks. There are no cancellation fees – start or stop your account anytime.</p>
+    </details>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>Questions? Call <a href="#">000-800-040-1843</a></p>
+      <div class="foot-grid" role="navigation" aria-label="Footer">
+        <div>
+          <a href="#">FAQ</a>
+          <a href="#">Investor Relations</a>
+          <a href="#">Privacy</a>
+          <a href="#">Speed Test</a>
+        </div>
+        <div>
+          <a href="#">Help Centre</a>
+          <a href="#">Jobs</a>
+          <a href="#">Cookie Preferences</a>
+          <a href="#">Legal Notices</a>
+        </div>
+        <div>
+          <a href="#">Account</a>
+          <a href="#">Ways to Watch</a>
+          <a href="#">Corporate Information</a>
+          <a href="#">Only on Netflix</a>
+        </div>
+        <div>
+          <a href="#">Media Centre</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Contact Us</a>
+        </div>
+      </div>
+      <div class="copyr">
+        <select class="lang" aria-label="Choose language">
+          <option>English</option>
+          <option>हिन्दी</option>
+        </select>
+        <p class="muted">Netflix India (clone demo)</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
